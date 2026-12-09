@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T05:46:40+00:00",
+  "generated_at": "2026-12-09T02:52:40+00:00",
   "counts": {
     "alive": 2,
     "grace": 0,
@@ -16,20 +16,29 @@
       "detail": "24 channel(s)",
       "note": ""
     },
+    "live:Mux 测试流": {
+      "ok": true,
+      "kind": "m3u8",
+      "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+      "latency_ms": 55,
+      "items": 5,
+      "detail": "5 channel(s)",
+      "note": ""
+    },
     "misc:wallpaper": {
       "ok": true,
       "kind": "http",
       "url": "https://picsum.photos/1920/1080",
-      "latency_ms": 917,
+      "latency_ms": 254,
       "items": 0,
-      "detail": "HTTP 200 335115B",
+      "detail": "HTTP 200 286098B",
       "note": ""
     },
     "site:example_spider": {
       "ok": false,
       "kind": "http",
       "url": "https://demo-jars.example.com/custom_spider.jar",
-      "latency_ms": 1064,
+      "latency_ms": 1054,
       "items": 0,
       "targets": [
         {
@@ -41,20 +50,11 @@
       ],
       "detail": "[example_spider] jar 地址失败: URLError: <urlopen error [Errno -5] No address associated with hostname>"
     },
-    "parse:示例解析": {
-      "ok": false,
-      "kind": "http",
-      "url": "https://demo-parse.example.com/api.php/provide/vod/",
-      "latency_ms": 1063,
-      "items": 0,
-      "detail": "URLError: <urlopen error [Errno -5] No address associated with hostname>",
-      "note": ""
-    },
     "site:example_rule": {
       "ok": false,
       "kind": "http",
       "url": "https://demo-rules.example.com/rules/demo.js",
-      "latency_ms": 1075,
+      "latency_ms": 1056,
       "items": 0,
       "targets": [
         {
@@ -66,11 +66,20 @@
       ],
       "detail": "[example_rule] ext 地址失败: URLError: <urlopen error [Errno -5] No address associated with hostname>"
     },
+    "parse:示例解析": {
+      "ok": false,
+      "kind": "http",
+      "url": "https://demo-parse.example.com/api.php/provide/vod/",
+      "latency_ms": 1060,
+      "items": 0,
+      "detail": "URLError: <urlopen error [Errno -5] No address associated with hostname>",
+      "note": ""
+    },
     "site:example_cms": {
       "ok": false,
       "kind": "cms",
       "url": "https://demo-cms.example.com/api.php/provide/vod/",
-      "latency_ms": 1056,
+      "latency_ms": 1049,
       "items": 0,
       "targets": [
         {
@@ -86,7 +95,7 @@
       "ok": false,
       "kind": "cms",
       "url": "https://demo-probe.example.com/api.php/provide/vod/",
-      "latency_ms": 1081,
+      "latency_ms": 1050,
       "items": 0,
       "targets": [
         {
@@ -97,15 +106,6 @@
         }
       ],
       "detail": "[example_probe] probe 采集失败: URLError: <urlopen error [Errno -5] No address associated with hostname>"
-    },
-    "live:Mux 测试流": {
-      "ok": true,
-      "kind": "m3u8",
-      "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
-      "latency_ms": 19626,
-      "items": 5,
-      "detail": "5 channel(s)",
-      "note": ""
     }
   }
 }
