@@ -1,11 +1,11 @@
 {
   "live:Mux 测试流": {
-    "ok": 66,
+    "ok": 67,
     "fail": 0,
     "consecutive_fail": 0,
-    "last_ok": "2026-12-14T07:09:17+00:00",
+    "last_ok": "2026-12-15T13:27:09+00:00",
     "last_fail": null,
-    "last_latency_ms": 123,
+    "last_latency_ms": 173,
     "last_items": 5,
     "recent": [
       1,
@@ -22,12 +22,12 @@
     "unverified": false
   },
   "live:Apple bipbop": {
-    "ok": 66,
+    "ok": 67,
     "fail": 0,
     "consecutive_fail": 0,
-    "last_ok": "2026-12-14T07:09:17+00:00",
+    "last_ok": "2026-12-15T13:27:09+00:00",
     "last_fail": null,
-    "last_latency_ms": 166,
+    "last_latency_ms": 158,
     "last_items": 24,
     "recent": [
       1,
@@ -45,10 +45,10 @@
   },
   "site:example_rule": {
     "ok": 0,
-    "fail": 66,
-    "consecutive_fail": 66,
+    "fail": 67,
+    "consecutive_fail": 67,
     "last_ok": null,
-    "last_fail": "2026-12-14T07:09:17+00:00",
+    "last_fail": "2026-12-15T13:27:09+00:00",
     "last_latency_ms": 0,
     "last_items": 0,
     "recent": [
@@ -67,10 +67,10 @@
   },
   "parse:示例解析": {
     "ok": 0,
-    "fail": 66,
-    "consecutive_fail": 66,
+    "fail": 67,
+    "consecutive_fail": 67,
     "last_ok": null,
-    "last_fail": "2026-12-14T07:09:17+00:00",
+    "last_fail": "2026-12-15T13:27:09+00:00",
     "last_latency_ms": 0,
     "last_items": 0,
     "recent": [
@@ -89,10 +89,10 @@
   },
   "site:example_spider": {
     "ok": 0,
-    "fail": 66,
-    "consecutive_fail": 66,
+    "fail": 67,
+    "consecutive_fail": 67,
     "last_ok": null,
-    "last_fail": "2026-12-14T07:09:17+00:00",
+    "last_fail": "2026-12-15T13:27:09+00:00",
     "last_latency_ms": 0,
     "last_items": 0,
     "recent": [
@@ -111,10 +111,10 @@
   },
   "site:example_probe": {
     "ok": 0,
-    "fail": 66,
-    "consecutive_fail": 66,
+    "fail": 67,
+    "consecutive_fail": 67,
     "last_ok": null,
-    "last_fail": "2026-12-14T07:09:17+00:00",
+    "last_fail": "2026-12-15T13:27:09+00:00",
     "last_latency_ms": 0,
     "last_items": 0,
     "recent": [
@@ -133,10 +133,10 @@
   },
   "site:example_cms": {
     "ok": 0,
-    "fail": 66,
-    "consecutive_fail": 66,
+    "fail": 67,
+    "consecutive_fail": 67,
     "last_ok": null,
-    "last_fail": "2026-12-14T07:09:17+00:00",
+    "last_fail": "2026-12-15T13:27:09+00:00",
     "last_latency_ms": 0,
     "last_items": 0,
     "recent": [
