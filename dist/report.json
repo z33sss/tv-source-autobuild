@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T22:48:07+00:00",
+  "generated_at": "2027-01-01T22:51:22+00:00",
   "counts": {
     "alive": 2,
     "grace": 0,
@@ -11,7 +11,7 @@
       "ok": true,
       "kind": "m3u8",
       "url": "https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8",
-      "latency_ms": 60,
+      "latency_ms": 111,
       "items": 24,
       "detail": "24 channel(s)",
       "note": ""
@@ -20,7 +20,7 @@
       "ok": true,
       "kind": "m3u8",
       "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
-      "latency_ms": 73,
+      "latency_ms": 146,
       "items": 5,
       "detail": "5 channel(s)",
       "note": ""
@@ -29,32 +29,16 @@
       "ok": true,
       "kind": "http",
       "url": "https://picsum.photos/1920/1080",
-      "latency_ms": 437,
+      "latency_ms": 381,
       "items": 0,
-      "detail": "HTTP 200 304229B",
+      "detail": "HTTP 200 83058B",
       "note": ""
-    },
-    "site:example_spider": {
-      "ok": false,
-      "kind": "http",
-      "url": "https://demo-jars.example.com/custom_spider.jar",
-      "latency_ms": 1085,
-      "items": 0,
-      "targets": [
-        {
-          "label": "jar",
-          "kind": "http",
-          "url": "https://demo-jars.example.com/custom_spider.jar",
-          "ok": false
-        }
-      ],
-      "detail": "[example_spider] jar 地址失败: URLError: <urlopen error [Errno -5] No address associated with hostname>"
     },
     "site:example_rule": {
       "ok": false,
       "kind": "http",
       "url": "https://demo-rules.example.com/rules/demo.js",
-      "latency_ms": 1095,
+      "latency_ms": 1090,
       "items": 0,
       "targets": [
         {
@@ -66,11 +50,27 @@
       ],
       "detail": "[example_rule] ext 地址失败: URLError: <urlopen error [Errno -5] No address associated with hostname>"
     },
+    "site:example_spider": {
+      "ok": false,
+      "kind": "http",
+      "url": "https://demo-jars.example.com/custom_spider.jar",
+      "latency_ms": 1092,
+      "items": 0,
+      "targets": [
+        {
+          "label": "jar",
+          "kind": "http",
+          "url": "https://demo-jars.example.com/custom_spider.jar",
+          "ok": false
+        }
+      ],
+      "detail": "[example_spider] jar 地址失败: URLError: <urlopen error [Errno -5] No address associated with hostname>"
+    },
     "parse:示例解析": {
       "ok": false,
       "kind": "http",
       "url": "https://demo-parse.example.com/api.php/provide/vod/",
-      "latency_ms": 1098,
+      "latency_ms": 1096,
       "items": 0,
       "detail": "URLError: <urlopen error [Errno -5] No address associated with hostname>",
       "note": ""
@@ -79,7 +79,7 @@
       "ok": false,
       "kind": "cms",
       "url": "https://demo-probe.example.com/api.php/provide/vod/",
-      "latency_ms": 1077,
+      "latency_ms": 1072,
       "items": 0,
       "targets": [
         {
@@ -95,7 +95,7 @@
       "ok": false,
       "kind": "cms",
       "url": "https://demo-cms.example.com/api.php/provide/vod/",
-      "latency_ms": 1076,
+      "latency_ms": 1083,
       "items": 0,
       "targets": [
         {
